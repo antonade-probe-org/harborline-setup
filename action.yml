@@ -1,0 +1,7 @@
+name: Harborline setup
+description: Prints the setup version
+runs:
+  using: composite
+  steps:
+    - run: echo "setup 1.0.0"
+      shell: bash
